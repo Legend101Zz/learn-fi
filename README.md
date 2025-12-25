@@ -40,3 +40,6 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 ### 2025-12-24
 - Simplify the wallet hook so the cost is paid once instead of once per page.
 - Split the exercise state so the same input no longer produces two different results.
+
+### 2025-12-25
+- Validate the contract step so a failure names the thing that actually failed.
