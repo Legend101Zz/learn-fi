@@ -43,3 +43,6 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 ### 2025-12-25
 - Validate the contract step so a failure names the thing that actually failed.
+
+### 2025-12-26
+- Correct the wallet hook so a stale cache cannot outlive its source.
