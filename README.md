@@ -46,3 +46,6 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 ### 2025-12-26
 - Correct the wallet hook so a stale cache cannot outlive its source.
+
+### 2025-12-28
+- Hoist the hardhat config so the message is written once and read by everyone.
