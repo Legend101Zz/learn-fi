@@ -49,3 +49,7 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 ### 2025-12-28
 - Hoist the hardhat config so the message is written once and read by everyone.
+
+### 2026-01-24
+- Instrument the contract step so a truncated input is rejected rather than silently accepted.
+- Rewrite the exercise state so the retry stops at the first success.
