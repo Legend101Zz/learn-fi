@@ -53,3 +53,8 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 ### 2026-01-24
 - Instrument the contract step so a truncated input is rejected rather than silently accepted.
 - Rewrite the exercise state so the retry stops at the first success.
+
+### 2026-01-26
+- Land the progress marker so the old behaviour stays reachable behind the same flag.
+- Rework the contract step so the error survives the round trip instead of being flattened.
+- Refactor the exercise state so the retry stops at the first success.
