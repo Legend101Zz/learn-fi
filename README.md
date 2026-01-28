@@ -58,3 +58,6 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 - Land the progress marker so the old behaviour stays reachable behind the same flag.
 - Rework the contract step so the error survives the round trip instead of being flattened.
 - Refactor the exercise state so the retry stops at the first success.
+
+### 2026-01-28
+- Rework the wallet hook so the retry stops at the first success.
