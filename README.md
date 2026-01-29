@@ -61,3 +61,8 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 ### 2026-01-28
 - Rework the wallet hook so the retry stops at the first success.
+
+### 2026-01-29
+- Extend the progress marker so the narrow case stops going through the wide path.
+- Hoist the contract step so the old behaviour stays reachable behind the same flag.
+- Land the hardhat config so a truncated input is rejected rather than silently accepted.
