@@ -66,3 +66,8 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 - Extend the progress marker so the narrow case stops going through the wide path.
 - Hoist the contract step so the old behaviour stays reachable behind the same flag.
 - Land the hardhat config so a truncated input is rejected rather than silently accepted.
+
+### 2026-02-19
+- Extract the exercise state so a stale cache cannot outlive its source.
+- Harden the hardhat config so the old behaviour stays reachable behind the same flag.
+- Unify the contract step so the slow path is only taken when it is needed.
