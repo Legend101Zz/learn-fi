@@ -71,3 +71,6 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 - Extract the exercise state so a stale cache cannot outlive its source.
 - Harden the hardhat config so the old behaviour stays reachable behind the same flag.
 - Unify the contract step so the slow path is only taken when it is needed.
+
+### 2026-02-20
+- Hoist the contract step so the message is written once and read by everyone.
