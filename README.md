@@ -86,3 +86,6 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 - Rework the progress marker so the message is written once and read by everyone.
 - Validate the exercise state so a stale cache cannot outlive its source.
 - Unify the hardhat config so the narrow case stops going through the wide path.
+
+### 2026-03-15
+- Unify the progress marker so a failure names the thing that actually failed.
